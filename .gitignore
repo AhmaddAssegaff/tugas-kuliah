@@ -5,3 +5,12 @@ semester-1/pemvis/alien-game/*
 *.class
 
 semester-3/prak-so/*
+**/target/
+
+.idea/
+*.iml
+out/
+
+.project
+.classpath
+.settings/
