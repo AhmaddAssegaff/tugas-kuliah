@@ -17,9 +17,11 @@ public class FrameA extends JFrame {
 
   public static void main(String[] args) {
     FrameA frameA = new FrameA();
-    Container container = new Container();
-    JButton jButton = new JButton();
+    Container container = frameA.getContentPane();
 
+    JButton jButton = new JButton("OK");
     container.add(jButton);
+
+    frameA.setVisible(true);
   }
 }
